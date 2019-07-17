@@ -1,3 +1,3 @@
-Welcome to the __UnityGame__ wiki!
+Welcome to the _UnityGame_ wiki!
 
 
