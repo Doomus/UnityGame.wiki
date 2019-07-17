@@ -1,3 +1,5 @@
-Welcome to the _UnityGame_ wiki!
+# Welcome to the _UnityGame_ wiki!
 
+
+For a list of how to use Markdown check out [this page](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
