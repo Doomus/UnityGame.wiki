@@ -1,5 +1,8 @@
   Stage       | Mechanics   | Art | Sound |
 | ------------- |:-------------:| -----:| ----- |
-|      | Prototype |  |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+|         | Prototype     |       |
+| Phase 1 | - Movement req to play
+- Enemy movement, trigger
+- win/lose conditions/feedback
+     |   $12 |
+| Phase 2 | are neat      |    $1 |
