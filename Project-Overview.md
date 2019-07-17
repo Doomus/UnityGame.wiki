@@ -14,4 +14,16 @@
 | |  Complete basic puzzle functions|Low Poly|main/in game menu navigation sound     |
 |  | Be able to “advance” |Blocky textures - differentiate/recognize progress|     |
 |  |  Main menu, in-game basic menu navigation |     |advanced movement feedback     |
+| Pt 2 |       |     |     |
+|  | 1 complete level to test|testing color schemes + lighting|     |
+|  | are neat      |several level layouts|puzzle feedback|
+|  | are neat      |choose art style|enemy feedback|
+| Phase 2 | are neat      |    $1 |     |
+| Phase 2 | are neat      |    $1 |     |
+| Phase 2 | are neat      |    $1 |     |
+| Phase 2 | are neat      |    $1 |     |
+| Phase 2 | are neat      |    $1 |     |
+| Phase 2 | are neat      |    $1 |     |
+| Phase 2 | are neat      |    $1 |     |
+| Phase 2 | are neat      |    $1 |     |
 | Phase 2 | are neat      |    $1 |     |
