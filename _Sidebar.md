@@ -6,9 +6,13 @@
 #### [Notes](https://github.com/Doomus/UnityGame/wiki/Notes-Format)
 
 >> Prototype
+
 >> MVP
+
 >> Brush Up
+
 >> Deliverable
+
 #### Assignments
 
 #### [Art](https://github.com/Doomus/UnityGame/wiki/Art)
