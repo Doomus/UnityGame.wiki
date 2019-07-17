@@ -10,8 +10,8 @@
 |  | develop different puzzle ideas |main + in-game menu layout |progress feedback (+/-) |
 |  | Bugs*      |     |     |
 |MVP|     |     |     |
-| Phase 3 | are neat      |    $1 |     |
-| Phase 2 | are neat      |    $1 |     |
+| Pt 1 |       |     |     |
+| Phase 2 |  Complete basic puzzle functions|Low Poly|main/in game menu navigation sound     |
 | Phase 2 | are neat      |    $1 |     |
 | Phase 2 | are neat      |    $1 |     |
 | Phase 2 | are neat      |    $1 |     |
