@@ -9,7 +9,7 @@
 
 >> [MVP](https://github.com/Doomus/UnityGame/wiki/Minimum-Viable-Product)
 
->> Brush Up
+>> [Brush Up](https://github.com/Doomus/UnityGame/wiki/Brush-Up)
 
 >> Deliverable
 
