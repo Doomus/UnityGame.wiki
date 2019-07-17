@@ -11,7 +11,7 @@
 
 >> [Brush Up](https://github.com/Doomus/UnityGame/wiki/Brush-Up)
 
->> Deliverable
+>> [Deliverable](https://github.com/Doomus/UnityGame/wiki/Deliverable)
 
 #### Assignments
 
