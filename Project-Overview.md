@@ -1,4 +1,4 @@
-|Stage 1      | Mechanics   | Art | Sound |
+|Stage     | Mechanics   | Art | Sound |
 |:------------- |:-------------|:-----|:----- |
 |Proto|      |          | |
 | Pt 1 |  Movement req to play|Grey Boxing|- Feedback|
