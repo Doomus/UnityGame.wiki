@@ -7,7 +7,7 @@
 
 >> [Prototype](https://github.com/Doomus/UnityGame/wiki/Prototype) 
 
->> MVP
+>> [MVP](https://github.com/Doomus/UnityGame/wiki/Minimum-Viable-Product)
 
 >> Brush Up
 
