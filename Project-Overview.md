@@ -1,5 +1,5 @@
-  Tables       | Mechanics   | Art | Sound |
+  Stage       | Mechanics   | Art | Sound |
 | ------------- |:-------------:| -----:| ----- |
-| col 3 is      | right-aligned | $1600 |
+|      | Prototype |  |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
