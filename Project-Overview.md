@@ -23,7 +23,12 @@
 |  |adv basic puzzle functions|(blocky colors, design stand-ins)|atmospheric sound|
 |  |Transition between levels|begin high poly creation|music for transitions|
 |  | Bugs*|  |different environments|
-| Phase 2 | are neat      |    $1 |     |
-| Phase 2 | are neat      |    $1 |     |
-| Phase 2 | are neat      |    $1 |     |
+| Brush Up|       |    |     |
+| Pt 1 |       |     |     |
+|  |Advanced movement|Advanced lighting/touch-ups|Main menu music|
+|  |complete svrl puzzles|High Poly replacement| UI/menus navigation sound|
+|Pt 2|       |    |     |
+|  | Smooth gameplay|High res textures||
+|  | Menus/UI defined|defined mood/atmosphere|     |
+|  | Bugs*      | defined levels w/ difficulty scale|     |
 | Phase 2 | are neat      |    $1 |     |
