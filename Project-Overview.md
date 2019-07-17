@@ -16,13 +16,13 @@
 |  |  Main menu, in-game basic menu navigation |     |advanced movement feedback     |
 | Pt 2 |       |     |     |
 |  | 1 complete level to test|testing color schemes + lighting|     |
-|  | are neat      |several level layouts|puzzle feedback|
-|  | are neat      |choose art style|enemy feedback|
-| Phase 2 | are neat      |    $1 |     |
-| Phase 2 | are neat      |    $1 |     |
-| Phase 2 | are neat      |    $1 |     |
-| Phase 2 | are neat      |    $1 |     |
-| Phase 2 | are neat      |    $1 |     |
+|  |    |several level layouts|puzzle feedback|
+|  |    |choose art style|enemy feedback|
+| Pt 3 |       |     |     |
+|  |continue building lvl 1 + test|minimal UI art + main page art|BG music|
+|  |adv basic puzzle functions|(blocky colors, design stand-ins)|atmospheric sound|
+|  |Transition between levels|begin high poly creation|music for transitions|
+|  | Bugs*|  |different environments|
 | Phase 2 | are neat      |    $1 |     |
 | Phase 2 | are neat      |    $1 |     |
 | Phase 2 | are neat      |    $1 |     |
