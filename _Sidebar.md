@@ -1,6 +1,6 @@
 Home
 
-[Notes](https://github.com/Doomus/UnityGame/wiki/_new)
+[Notes](https://github.com/Doomus/UnityGame/wiki/Notes-Format)
 
 Assignments
 
