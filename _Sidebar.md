@@ -5,7 +5,7 @@
 
 #### [Notes](https://github.com/Doomus/UnityGame/wiki/Notes-Format)
 
->> Prototype
+>> [Prototype](https://github.com/Doomus/UnityGame/wiki/Prototype) 
 
 >> MVP
 
