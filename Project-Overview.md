@@ -31,4 +31,9 @@
 |  | Smooth gameplay|High res textures||
 |  | Menus/UI defined|defined mood/atmosphere|     |
 |  | Bugs*      | defined levels w/ difficulty scale|     |
+|  | are neat      |    $1 |     |
+| Phase 2 | are neat      |    $1 |     |
+| Phase 2 | are neat      |    $1 |     |
+| Phase 2 | are neat      |    $1 |     |
+| Phase 2 | are neat      |    $1 |     |
 | Phase 2 | are neat      |    $1 |     |
