@@ -1,6 +1,6 @@
 Home
 
-Note
+[Notes](https://github.com/Doomus/UnityGame/wiki/_new)
 
 Assignments
 
