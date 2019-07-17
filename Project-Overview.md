@@ -11,7 +11,7 @@
 |  | Bugs*      |     |     |
 |MVP|     |     |     |
 | Pt 1 |       |     |     |
-| Phase 2 |  Complete basic puzzle functions|Low Poly|main/in game menu navigation sound     |
-| Phase 2 | are neat      |    $1 |     |
-| Phase 2 | are neat      |    $1 |     |
+| |  Complete basic puzzle functions|Low Poly|main/in game menu navigation sound     |
+|  | Be able to “advance” |Blocky textures - differentiate/recognize progress|     |
+|  |  Main menu, in-game basic menu navigation |     |advanced movement feedback     |
 | Phase 2 | are neat      |    $1 |     |
