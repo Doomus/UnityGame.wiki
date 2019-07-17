@@ -1,7 +1,7 @@
 #### Home
 > Project Basics
 >> Important Questions
->> Project Plan Overview
+>> [Project Plan Overview](https://github.com/Doomus/UnityGame/wiki/Project-Overview)
 
 #### [Notes](https://github.com/Doomus/UnityGame/wiki/Notes-Format)
 
