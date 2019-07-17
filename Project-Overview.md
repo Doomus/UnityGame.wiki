@@ -1,4 +1,4 @@
-|Stage       | Mechanics   | Art | Sound |
+|Stage 1      | Mechanics   | Art | Sound |
 |:------------- |:-------------|:-----|:----- |
 |         | Prototype     |          | |
 | Pt 1 |  Movement req to play|Grey Boxing|- Feedback|
@@ -8,8 +8,8 @@
 |  | - Puzzle advancement|Develop art style proposals|- Feedback|
 |  | Triggers + Doors/advancing |1 “level” to test start - end|some puzzle aspects|
 |  | develop different puzzle ideas |main + in-game menu layout |progress feedback (+/-) |
-|  | are neat      |    $1 |     |
-| Phase 2 | are neat      |    $1 |     |
+|  | Bugs*      |     |     |
+| Stage 2 | are neat      |    $1 |     |
 | Phase 2 | are neat      |    $1 |     |
 | Phase 2 | are neat      |    $1 |     |
 | Phase 2 | are neat      |    $1 |     |
