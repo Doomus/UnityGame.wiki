@@ -31,7 +31,6 @@
 |  | Smooth gameplay|High res textures||
 |  | Menus/UI defined|defined mood/atmosphere|     |
 |  | Bugs*      | defined levels w/ difficulty scale|     |
-|Final| are neat      |     |     |
+|Final|       |     |     |
 |  | Remaining Bugs      |    |     |
-|  | are neat      |     |     |
 | |Smooth transition btwn lvls     |     |     |
