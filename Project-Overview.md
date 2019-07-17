@@ -7,7 +7,7 @@
 | Phase 3 |       |    |     |
 |  | - Puzzle advancement|Develop art style proposals|- Feedback|
 |  | Triggers + Doors/advancing |1 “level” to test start - end|some puzzle aspects|
-|  | develop different puzzle ideas |main + in-game menu layout |progress feedback ([positive and negative)     |
+|  | develop different puzzle ideas |main + in-game menu layout |progress feedback (+/-) |
 |  | are neat      |    $1 |     |
 | Phase 2 | are neat      |    $1 |     |
 | Phase 2 | are neat      |    $1 |     |
