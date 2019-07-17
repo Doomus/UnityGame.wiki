@@ -1,5 +1,5 @@
-  Stage       | Mechanics   | Art | Sound |
-| ------------- |:-------------|:-----|:----- |
+|Stage       | Mechanics   | Art | Sound |
+|: ------------- |:-------------|:-----|:----- |
 |         | Prototype     |          | |
 | Phase 1 |  Movement req to play|Grey Boxing|- Feedback|
 |         |  Enemy movement, trigger|Area to test movement|movement|
