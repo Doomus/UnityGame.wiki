@@ -14,5 +14,6 @@
 >> [Deliverable](https://github.com/Doomus/UnityGame/wiki/Deliverable)
 
 #### Assignments
+#### Audio
 
 #### [Art](https://github.com/Doomus/UnityGame/wiki/Art)
