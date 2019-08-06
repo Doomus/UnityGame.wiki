@@ -15,6 +15,6 @@
 
 #### Assignments
 #### Audio
->> [Ambiance](https://github.com/Doomus/UnityGame/wiki/Ambience)
+>> [Ambiance](https://github.com/Doomus/UnityGame/wiki/Ambiance)
 
 #### [Art](https://github.com/Doomus/UnityGame/wiki/Art)
