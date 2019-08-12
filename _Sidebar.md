@@ -2,6 +2,7 @@
 > Project Basics
 >> Important Questions
 >> [Project Plan Overview](https://github.com/Doomus/UnityGame/wiki/Project-Overview)
+> [https://github.com/Doomus/UnityGame/wiki/Lore](Lore)
 
 #### [Notes](https://github.com/Doomus/UnityGame/wiki/Notes-Format)
 
