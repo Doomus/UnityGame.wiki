@@ -1,0 +1,1 @@
+This is the place where Alex posts about the lore
