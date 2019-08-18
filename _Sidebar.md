@@ -2,7 +2,7 @@
 > Project Basics
 >> Important Questions
 
->> Game Outline
+>> [Game Design Doc](https://github.com/Doomus/UnityGame/wiki/Game-Design-Doc)
 
 >> [Project Plan Overview](https://github.com/Doomus/UnityGame/wiki/Project-Overview)
 
