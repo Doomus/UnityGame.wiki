@@ -15,14 +15,14 @@ Game Name – Perhaps also add a subtitle or high concept sentence.
 * 18+
 
 ### Game Flow Summary – How does the player move through the game. Both through framing the interface and the game itself.
-
 * Puzzle solving to advance through doors
 * Collecting grappling hooks/grappling hook heads to access areas
-* Look and Feel – What is the basic look and feel of the game? What is the visual style?
+
+### Look and Feel – What is the basic look and feel of the game? What is the visual style?
 * Realistic, sharp but organic, mechanical
 * Lighting
-* Well lit enough to traverse w/o handheld lighting, dim enough to require handheld lighting in some areas
-* Dirty/grimy, abandoned, overtaken
+* * Well lit enough to traverse w/o handheld lighting, dim enough to require handheld lighting in some areas
+* * Dirty/grimy, abandoned, overtaken
 
 ## Gameplay and Mechanics
 ### Gameplay
