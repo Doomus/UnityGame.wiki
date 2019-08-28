@@ -9,9 +9,9 @@ Player arrives at the station and sees that something has gone down, but isn't r
 
 Refueling is going to need to be accomplished first. It takes time to refuel. Other repairs can be accomplished after refuel is started.
 
-#### Objective 1.a: Get out
+#### Objective 1.1: Get out
 Player exits their ship and attempts to enter the station.
-#### Obstacle 1.a: The Door
+#### Obstacle 1.1: The Door
 
 * Problem: Trigger for the automatic door leading to the station is not functioning
 > * Solution: Player has to open it manually with the console
@@ -23,9 +23,9 @@ Player exits their ship and attempts to enter the station.
 > * Solution 1: Retrieve missing parts from the communications terminal in the airlock
 > * Solution 2: Retrieve missing parts from the repair equipment in player's ship
 
-#### Objective 1.b: Get to the Refuel Station
+#### Objective 1.2: Get to the Refuel Station
 The refuel station is nearby. From there all vehicles are refueled.
-#### Obstacle 1.b: Zero G
+#### Obstacle 1.2: Zero G
 
 Upon exiting through the now-functional door.
 
@@ -34,9 +34,9 @@ Upon exiting through the now-functional door.
 >> * 1.a: use magnetic anchors (encouraged behavior: _it is the most efficient means of travel_)
 > * Solution 2: Magnetic boots (handicap: _slow and steady_)
 
-#### Objective 1.c: Get to the Refuel Station
+#### Objective 1.3: Get to the Refuel Station
 The primary entrance to the refuel station is nearby, on the other side of the gap.
-#### Obstacle 1.c: The Primary Hunter
+#### Obstacle 1.3: The Primary Hunter
 
 * Problem: The Primary Hunter is in the way of the primary entrance
 > * Solution 1: Find an alternate path
@@ -51,9 +51,9 @@ The primary entrance to the refuel station is nearby, on the other side of the g
 >> * `Foil: There are Jellies all over the place down here`
 >> * `Player finds: Lots of tools in a tool box. What do they keep, what do they leave behind. Are they now lugging around a tool box? Do they empty it into their bag?`
 
-#### Objective 1.d: Find the Refuel Station
+#### Objective 1.4: Find the Refuel Station
 With a new map and some new tools, player has to make it to the refuel station
-#### Obstacle 1.d: Pathfinding
+#### Obstacle 1.4: Pathfinding
 
 * Problem: Trams are down
 > * Solution: Creative pathfinding
@@ -70,13 +70,13 @@ The fuel station is, believe it or not, active. All the computers are functional
 * Problem: What is the correct computer code
 > * Solution: The clue is in the room (_there may be more than one clue_)
 
-#### Obstacle 2.1: Clamp won't engage
+#### Obstacle 2.a: Clamp won't engage
 
 * Problem: The auto engage mechanism is jammed
 > * Solution 1: attempt to fix the computer (this will fail, but won't fry the system)
 > * Solution 2:  move on and engage the clamp manually
 
-#### Objective 2.a: Engage the mechanism manually
+#### Objective 2.1: Engage the mechanism manually
 
 * Problem: figuring out how the mechanism works
 > * Solution: Trial and error (_there are 3 things that need to be switched in the right order before pulling the hydraulic clamp lever_)
