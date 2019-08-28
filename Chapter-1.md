@@ -9,7 +9,7 @@ Player arrives at the station and sees that something has gone down, but isn't r
 
 **The player was already planning on coming to this station for repair and refuel.** _(keeping things concise, uncomplicated, and to the point)_
 
-_Refueling is going to need to be accomplished first. It takes time to refuel. Other repairs can be accomplished after refuel is started._
+Refueling is going to need to be accomplished first. It takes time to refuel. Other repairs can be accomplished after refuel is started.
 
 ### Objective 1.a: Get out
 Player exits their ship and attempts to enter the station.
