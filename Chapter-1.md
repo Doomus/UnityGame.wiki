@@ -15,15 +15,15 @@ Refueling is going to need to be accomplished first. It takes time to refuel. Ot
 Player exits their ship and attempts to enter the station.
 #### Obstacle 1: The Door
 
-Problem: Trigger for the automatic door leading to the station is not functioning
-Solution: Player has to open it manually with the console
+* Problem: Trigger for the automatic door leading to the station is not functioning
+* Solution: Player has to open it manually with the console
 
-Problem: Console is malfunctioning
-Solution: Look inside to find out what's wrong
+* Problem: Console is malfunctioning
+* Solution: Look inside to find out what's wrong
 
-Problem: Discover that the console is missing parts
-Solution 1: Retrieve missing parts from the communications terminal in the airlock
-Solution 2: Retrieve missing parts from the repair equipment in player's ship
+* Problem: Discover that the console is missing parts
+* Solution 1: Retrieve missing parts from the communications terminal in the airlock
+* Solution 2: Retrieve missing parts from the repair equipment in player's ship
 
 ### Objective 1.b: Get to the Refuel Station
 The refuel station is nearby. From there all vehicles are refueled.
