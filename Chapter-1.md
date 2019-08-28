@@ -32,9 +32,9 @@ The refuel station is nearby. From there all vehicles are refueled.
 Upon exiting through the now-functional door.
 
 Problem: Player is faced with a gaping hole that will need to be transversed
-> Solution 1: Grappling hook (handicap: _needed to limit usage of grappling hook_)
->> 1.a: use magnetic anchors (encouraged behavior: _it is the most efficient means of travel_)
-> Solution 2: Magnetic boots (handicap: _slow and steady_)
+> * Solution 1: Grappling hook (handicap: _needed to limit usage of grappling hook_)
+>> * 1.a: use magnetic anchors (encouraged behavior: _it is the most efficient means of travel_)
+> * Solution 2: Magnetic boots (handicap: _slow and steady_)
 
 ### Objective 1.c: Get to the Refuel Station
 The primary entrance to the refuel station is nearby, on the other side of the gap.
@@ -43,8 +43,8 @@ The primary entrance to the refuel station is nearby, on the other side of the g
 Problem: The Primary Hunter is in the way of the primary entrance
 > Solution 1: Find an alternate path
 Problem: Primary Hunter sees the player
-> Solution 1: Run and hide
-> Solution 2: Keep your eyes on it and slowly move out of its line of site
+> * Solution 1: Run and hide
+> * Solution 2: Keep your eyes on it and slowly move out of its line of site
 >> Result: as soon as the player runs or is overwhelmed by the moths, the Primary Hunter attacks the player and takes them to a new place where it watches the player patiently. The player blacks out. When the player opens their eyes the Primary Hunter is gone. 
 Problem: Player is in an unknown location (thought they have all their equipment)
 > Solution: Find a map and get to the refueling station (the player's ship can't get out of this shit hole without fuel)
