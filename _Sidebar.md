@@ -9,7 +9,7 @@
 
 ## Objectives and Plot
 Chapter Breakdown
-> [Chapter 1](https://github.com/Doomus/UnityGame/wiki/Chapter-1): 
+> [Chapter 1](https://github.com/Doomus/UnityGame/wiki/Chapter-1)
 > * Goal for Project
 
 > Chapter 2
