@@ -12,13 +12,13 @@ Chapter Breakdown
 > [Chapter 1](https://github.com/Doomus/UnityGame/wiki/Chapter-1)
 > * Goal for Project
 
-> Chapter 2
+> [Chapter 2](https://github.com/Doomus/UnityGame/wiki/Chapter-2)
 
-> Chapter 3
+> [Chapter 3](https://github.com/Doomus/UnityGame/wiki/Chapter-3)
 
-> Chapter 4
+> [Chapter 4](https://github.com/Doomus/UnityGame/wiki/Chapter-4)
 
-> Chapter 5
+> [Chapter 5](https://github.com/Doomus/UnityGame/wiki/Chapter-5)
 
 > [Lore](https://github.com/Doomus/UnityGame/wiki/Lore)
 
